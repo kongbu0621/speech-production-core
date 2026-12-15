@@ -1,0 +1,23 @@
+{
+  "name": "speech-production-core",
+  "version": "0.1.0-alpha.1",
+  "description": "将已经确定时间边界的语音片段转换为带毫秒时间码的 SRT 字幕。",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "exports": "./src/index.js",
+  "files": [
+    "src/",
+    "docs/",
+    "examples/"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/basic.js",
+    "check": "node --check src/index.js && node --check examples/basic.js && node --test",
+    "verify:package": "node tools/verify-package.js"
+  }
+}
